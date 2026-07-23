@@ -1,0 +1,56 @@
+[
+   {
+      "_name": "Project Maker",
+      "_shortName": "Project Maker",
+      "_description": "Project Maker",
+      "_userType": "project-maker"
+   },
+   {
+      "_name": "importHelperTemplate",
+      "_shortName": "importHelperTemplate",
+      "_description": "importHelperTemplate",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "mapboxTemplate",
+      "_shortName": "mapboxTemplate",
+      "_description": "mapboxTemplate",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "bmsHelperTemplate",
+      "_shortName": "bmsHelperTemplate",
+      "_description": "BMS helper script (equipment sync, alerts, rule sparks, point limits)",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "bmsDatasourceAdapterTemplate",
+      "_shortName": "bmsDatasourceAdapterTemplate",
+      "_description": "BMS datasource adapter — maps connector evalData to standard shapes",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "chartToolsTemplate",
+      "_shortName": "chartToolsTemplate",
+      "_description": "Deterministic chart-data MCP tool implementations (uploaded into new projects as chart_tools_scripts)",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "aiaSetupTemplate",
+      "_shortName": "aiaSetupTemplate",
+      "_description": "AIA automation: seeds, schemas, KB, MCP tools, AI agents/teams (loaded by Project Maker at project create)",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "notificationsConfigTemplate",
+      "_shortName": "notificationsConfigTemplate",
+      "_description": "Notifications navigation script template",
+      "_userType": "quick-temp"
+   },
+   {
+      "_name": "metricSetupTemplate",
+      "_shortName": "metricSetupTemplate",
+      "_description": "Home page metric chart config, SkySpark fetcher orchestrator, and Haystack transforms",
+      "_userType": "quick-temp"
+   }
+]

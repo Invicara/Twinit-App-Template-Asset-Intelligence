@@ -1,0 +1,69 @@
+// Plain elements (not MUI Typography) — avoids v4 @material-ui + v7 MUI class collisions when pickers open
+.all-alerts {
+  &__title {
+    font-size: 1rem;
+    line-height: 1.2;
+    color: #1d1d1d;
+    margin: 0;
+    font-weight: 400;
+  }
+
+  @media (min-width: 600px) {
+    &__title {
+      font-size: 1.25rem;
+    }
+  }
+
+  @media (min-width: 900px) {
+    &__title {
+      font-size: 1.75rem;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    &__title {
+      font-size: 2.25rem;
+    }
+  }
+
+  &__subtitle {
+    color: #5d5d5d;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 8px 0 0;
+  }
+
+  &__timeHeading {
+    color: #5d5d5d;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  &__empty {
+    flex: 1 1 auto;
+    display: flex;
+    padding: 32px 16px;
+  }
+
+  &__emptyMessage {
+    margin: auto;
+    width: 320px;
+    text-align: center;
+  }
+
+  &__emptyMessage img {
+    display: block;
+    margin: 0 auto 12px;
+  }
+
+  &__emptyTitle {
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+
+  &__emptySub {
+    color: #5d5d5d;
+    margin: 0;
+  }
+}

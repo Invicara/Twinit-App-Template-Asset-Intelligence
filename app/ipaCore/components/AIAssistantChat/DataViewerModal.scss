@@ -1,0 +1,57 @@
+$accent: #C71784;
+$text-primary: #1D1D1D;
+$text-muted: #999;
+$border-color: #E5E5E5;
+$bg-white: #FFFFFF;
+
+.data-viewer-modal__paper {
+  border-radius: 16px !important;
+  max-height: 90vh !important;
+  overflow: hidden;
+}
+
+.data-viewer-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid $border-color;
+  background: $bg-white;
+  flex-shrink: 0;
+}
+
+.data-viewer-modal__header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.data-viewer-modal__header-icon {
+  color: $accent;
+  font-size: 20px !important;
+}
+
+.data-viewer-modal__header-title {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: $text-primary;
+}
+
+.data-viewer-modal__close-btn {
+  color: $text-muted !important;
+
+  &:hover {
+    color: $text-primary !important;
+  }
+}
+
+.data-viewer-modal__content {
+  padding: 0 !important;
+  overflow-y: auto;
+
+  .sdv__root {
+    box-shadow: none;
+    border-radius: 0;
+    border: none;
+  }
+}

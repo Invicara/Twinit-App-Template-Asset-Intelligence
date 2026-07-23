@@ -1,0 +1,20 @@
+.home-alert-carousel,
+.home-alert-carousel__row {
+  height: auto !important;
+  max-height: none !important;
+}
+
+.home-alert-carousel__row {
+  align-items: stretch !important;
+}
+
+.home-alert-carousel__item {
+  height: 100% !important;
+  align-self: stretch !important;
+}
+
+.home-alert-carousel .alert-card--homeCarousel {
+  height: 100% !important;
+  min-height: 200px !important;
+  max-height: 200px !important;
+}

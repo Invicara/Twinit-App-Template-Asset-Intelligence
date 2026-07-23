@@ -1,0 +1,16 @@
+.all-tickets {
+  &__title {
+    font-size: 24px;
+    line-height: 1.2;
+    color: #1d1d1d;
+    margin: 0;
+    font-weight: 400;
+  }
+
+  &__subtitle {
+    color: #5d5d5d;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 8px 0 0;
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "handlers": {
+    "userGroups": {
+      "title": "User Group",
+      "actionTitle": "User Group Actions",
+      "icon": "fas fa-users fa-2x",
+      "pageComponent": "users/UserGroupView",
+      "path": "/UserGroupView",
+      "config": {
+        "appUrl": "/",
+        "allowUserGroupEdit": true,
+        "allowUserGroupInvite": true,
+        "allowManageInvites": true,
+        "allowManageUsers": true
+      }
+    },
+    "HomePage": {
+      "title": "Homepage",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "HomePage",
+      "description": "HomePage View",
+      "pageComponent": "homePage/HomePage",
+      "path": "/homePage",
+      "scriptTypes": [],
+      "config": {}
+    },
+    "AiDashboard": {
+      "title": "AI Assisted Dashboard",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "AIADashboard",
+      "description": "AI Assisted Dashboard",
+      "pageComponent": "AiaDashboard/AiaDashboardView",
+      "path": "/aiadashboard",
+      "scriptTypes": [],
+      "config": {}
+    },
+    "Overview": {
+      "title": "Alert Overview",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "overview",
+      "description": "Alert overview",
+      "pageComponent": "alertsSection/AlertsOverview",
+      "path": "/alertsOverview",
+      "scriptTypes": [],
+      "config": {}
+    },
+    "AllAlerts": {
+      "title": "All Alerts",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "allAlerts",
+      "description": "All Alerts",
+      "pageComponent": "alertsSection/AllAlerts",
+      "path": "/allAlerts",
+      "scriptTypes": [],
+      "config": {}
+    },
+    "KnowledgeGraph": {
+      "title": "Knowledge Graph",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "KnowledgeGraph",
+      "description": "Knowledge Graph",
+      "pageComponent": "alertDetails/KnowledgeGraph",
+      "path": "/knowledgegraph",
+      "scriptTypes": [],
+      "config": {}
+    },
+    "TicketsOverview": {
+      "title": "Overview",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "Tickets",
+      "description": "Tickets",
+      "pageComponent": "tickets/TicketsOverview",
+      "path": "/ticketsOverview",
+      "scriptTypes": [],
+      "config": {}
+    },
+    "AllTickets": {
+      "title": "All Tickets",
+      "icon": "fas fa-exclamation-triangle fa-2x",
+      "shortName": "All Tickets",
+      "description": "All Tickets",
+      "pageComponent": "tickets/AllTickets",
+      "path": "/allTickets",
+      "scriptTypes": [],
+      "config": {}
+    }
+  },
+  "homepage": {
+    "handler": "HomePage"
+  },
+  "groupedPages": {
+    "Homepage": {
+      "position": 1,
+      "pages": [
+        {
+          "page": "HomePage",
+          "handler": "HomePage"
+        }
+      ]
+    },
+    "AiDashboard": {
+      "position": 2,
+      "pages": [
+        {
+          "page": "AiDashboard",
+          "handler": "AiDashboard"
+        }
+      ]
+    },
+    "Alerts": {
+      "position": 2,
+      "pages": [
+        {
+          "page": "Overview",
+          "handler": "Overview"
+        },
+        {
+          "page": "AllAlerts",
+          "handler": "AllAlerts"
+        }
+      ]
+    },
+    "KnowledgeGraph": {
+      "position": 3,
+      "pages": [
+        {
+          "page": "KnowledgeGraph",
+          "handler": "KnowledgeGraph"
+        }
+      ]
+    },
+    "Tickets": {
+      "position": 4,
+      "pages": [
+        {
+          "page": "TicketsOverview",
+          "handler": "TicketsOverview"
+        },
+        {
+          "page": "AllTickets",
+          "handler": "AllTickets"
+        }
+      ]
+    }
+  },
+  "settings": {
+    "appTitle": "Asset Intelligence App",
+    "appImage": {},
+    "headerComponent": "components/HeaderBar/HeaderBar",
+    "notificationIcon": true,
+    "sidebarComponent": "components/SidebarNav/SidebarNav",
+    "styles": {
+      "--app-accent-color": "#C71784",
+      "--head-bkg-color": "white",
+      "--head-appname-color": "black",
+      "--head-menu-bkg-color": "#FFFFFF",
+      "--head-menu-hover-color": "#F3F3F3",
+      "--nav-bkg-color": "#1D1D1D",
+      "--nav-icon-color": "#F3F3F3",
+      "--nav-hover-color": "#3E3E3E",
+      "--nav-activegrp-bkg-color": "#3E3E3E",
+      "--fancytree-one-color": "#C71784",
+      "--fancytree-one-channel-color": "#f3d5e4",
+      "--fancytree-two-color": "#f26827",
+      "--fancytree-two-channel-color": "#fde0d7",
+      "--fancytree-three-color": "#00a693",
+      "--fancytree-three-channel-color": "#cdebe8",
+      "--element-table-font-primary": "#141414",
+      "--element-table-font-secondary": "#757575",
+      "--element-table-font-disabled": "#9e9e9e",
+      "--element-table-border": "#9e9e9e",
+      "--element-table-selected-row-color": "lightcyan"
+    }
+  }
+}

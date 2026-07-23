@@ -1,0 +1,146 @@
+@import '~bootstrap/dist/css/bootstrap.min.css';
+
+@import "abstracts/variables";
+@import "icons";
+
+@import "components/tree";
+@import "components/modless-search-tab";
+@import "components/service-request-modal";
+@import "components/ipa-modal-collection-management.scss";
+@import "components/controls/scriptedmatterportviewer";
+@import "components/controls/genericiframe";
+@import "components/controls/simpletextthrobber";
+@import "components/controls/filtercontrol";
+@import "components/controls/fancytree";
+@import "components/controls/imageCarousel";
+@import "components/drawers";
+
+$react-blue: #00d8ff;
+$bar-dark-text: $react-blue;
+$dark: #000000;
+$positive: $react-blue;
+$ios-statusbar-height: 20px;
+$stable: f8f8f8;
+
+:root {
+  --app-accent-color: #C71784;
+  /* Collapsed custom SidebarNav width (MUI theme.spacing(6) at default spacing unit 8). */
+  --aia-sidebar-rail-width: 48px;
+  /* Knowledge Graph page horizontal inset (breadcrumb bleed + content padding stay in sync). */
+  --aia-kg-page-gutter: 16px;
+}
+
+
+/*overwrite styles from react-ifef*/
+//1. clear "i" right padding - react-ifef-styles.css' is forcing 10px which breaks spinning wheel
+i.fa-spin {
+    padding-right: 0px;
+    margin-right: 10px;//this is to create same space as the padding did
+}
+
+/*undo iaf-viewer styles until PLAT-4950 is resolved */
+.db-panel {
+  .container {
+    position: unset;
+    left: unset;
+    align-items: unset;
+    border: unset;
+    border-radius: unset;
+  }
+}
+
+/* Override page background color from framework */
+.generic-page-body {
+  background-color: #F9F9F9;
+}
+
+.flex-content,
+.grouped-left-nav-bar .flex-content {
+  background-color: #F9F9F9;
+}
+
+/* Scroll area track was white in ipa-core FlexContent.scroll-overflowY */
+.scroll-overflowY {
+  &::-webkit-scrollbar-track {
+    background: #F9F9F9;
+  }
+  margin: 0 !important;
+}
+
+/* Override framework's default 80px header height to match custom HeaderBar (56px) */
+.flex-container {
+  top: 56px !important;
+  height: calc(100% - 56px) !important;
+  background-color: #F9F9F9;
+}
+
+/*
+ * ipa-core sets .has-left-nav { margin-left: 80px } (newStyles). With sidebarComponent, FlexContent
+ * is a *sibling* of the nav strip inside #SidePanelContent — not under .grouped-left-nav-bar — so the
+ * grouped SCSS override never applies. Main content keeps 80px indent while SidebarNav is 48px → grey gap.
+ */
+#SidePanelContent .flex-content.has-left-nav {
+  margin-left: var(--aia-sidebar-rail-width) !important;
+}
+
+body.no-sidebar #SidePanelContent .flex-content.has-left-nav {
+  margin-left: 0 !important;
+}
+
+/* Breadcrumb: full width of main column; no scroll-on-hover (overflow was removed in component) */
+.page:has(.aia-secondary-breadcrumb-host) {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.flex-content:has(.aia-secondary-breadcrumb-host) {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.generic-page-body:has(> .aia-secondary-breadcrumb-host) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.aia-secondary-breadcrumb-host {
+  display: block;
+  /* Pull the dark bar into the same left inset as KG body content so flex/page chrome doesn’t show a light strip. */
+  margin-left: calc(-1 * var(--aia-kg-page-gutter));
+  width: calc(100% + var(--aia-kg-page-gutter)) !important;
+  min-width: calc(100% + var(--aia-kg-page-gutter)) !important;
+  max-width: none;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  /* Stay visible at the top of the main column while the Knowledge Graph page scrolls */
+  position: sticky;
+  top: 0;
+  /* Below SidebarNav (zIndex 11) so the expanded sidebar — including its Homepage button — stays clickable on top of the breadcrumb */
+  z-index: 10;
+}
+
+.aia-secondary-breadcrumb-bar {
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: none !important;
+}
+
+.aia-secondary-breadcrumb-nav {
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+

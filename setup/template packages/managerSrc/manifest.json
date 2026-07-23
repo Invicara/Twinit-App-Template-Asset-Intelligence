@@ -1,0 +1,93 @@
+{
+   "Template Name": "Quick Model View Manager",
+   "Template Version": "2.2.2",
+   "configs": [
+      {
+         "_name": "QuickViewManagerConfig",
+         "_shortName": "QuickViewManagerConfig",
+         "_description": "QuickViewManagerConfig",
+         "_userType": "quick-view"
+      },
+      {
+         "_name": "QuickViewAdminConfigTemplate",
+         "_shortName": "AdminConfigTemplate",
+         "_description": "QuickViewAdminConfigTemplate",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "QuickViewViewerConfigTemplate",
+         "_shortName": "ViewerConfigTemplate",
+         "_description": "QuickViewViewerConfigTemplate",
+         "_userType": "quick-temp"
+      }
+   ],
+   "scripts": [
+      {
+         "_name": "Project Maker",
+         "_shortName": "Project Maker",
+         "_description": "Project Maker",
+         "_userType": "project-maker"
+      },
+      {
+         "_name": "importHelperTemplate",
+         "_shortName": "importHelperTemplate",
+         "_description": "importHelperTemplate",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "mapboxTemplate",
+         "_shortName": "mapboxTemplate",
+         "_description": "mapboxTemplate",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "bmsHelperTemplate",
+         "_shortName": "bmsHelperTemplate",
+         "_description": "BMS helper script (equipment sync, alerts, rule sparks, point limits)",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "bmsDatasourceAdapterTemplate",
+         "_shortName": "bmsDSAdapterTemplate",
+         "_description": "BMS datasource adapter — maps connector evalData to standard shapes (composed into iaf_bms_helper)",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "notificationsConfigTemplate",
+         "_shortName": "notificationsConfig",
+         "_description": "Notifications navigation script template",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "metricSetupTemplate",
+         "_shortName": "metricSetupTemplate",
+         "_description": "Home page metric chart config, SkySpark fetcher orchestrator, and Haystack transforms",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "chartToolsTemplate",
+         "_shortName": "chartToolsTemplate",
+         "_description": "Deterministic chart-data MCP tool implementations (uploaded into new projects as chart_tools_scripts)",
+         "_userType": "quick-temp"
+      },
+      {
+         "_name": "aiaSetupTemplate",
+         "_shortName": "aiaSetupTemplate",
+         "_description": "AIA automation: seeds, schemas, KB, MCP tools, AI agents/teams (loaded by Project Maker at project create)",
+         "_userType": "quick-temp"
+      }
+   ],
+   "userGroups": [
+      {
+         "_name": "QMV Managers",
+         "_description": "admin",
+         "_shortName": "admin",
+         "permissions": {
+            "accessAll": true
+         }
+      }
+   ],
+   "userGroupToUserConfig": [
+      { "group": "QMV Managers", "config": "QuickViewManagerConfig" }
+   ]
+}

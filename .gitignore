@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# Cache
+.cache/
+.eslintcache
+.parcel-cache/
+
+# Misc
+*.tgz
+*.tar.gz
+
+# misc
+Twinit-Knowledgebase-IDE-Data/
+
+NOTES-RK/
+
+REPORTONPLAN.md
+MCPvsCURRENT.md
+NOTE-ON-PACKAGES.md
+UPDATES.md
+TO-DO-LIST.m
